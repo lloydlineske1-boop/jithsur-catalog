@@ -82,11 +82,46 @@ h2{color:#f0d080;letter-spacing:.08em}
 .card.dual .tab.n2{gap:1.3cqw}.card.dual .tab::after{content:"";position:absolute;left:50%;top:0;bottom:.45cqw;width:var(--seam);transform:translateX(-50%);background:linear-gradient(90deg,rgba(0,0,0,.45),var(--sg) 25%,#d4d8dc 50%,var(--sg) 75%,rgba(0,0,0,.45));z-index:-1}
 /*Set 2 symbol: numeral in the Arrival symbol slot*/.card .rar.set2::after{background-image:none!important;filter:none!important;content:"2";inset:0;display:flex;align-items:center;justify-content:center;font-family:Cinzel,serif;font-weight:700;font-size:5.2cqw;line-height:1;letter-spacing:0;color:#d08040;text-shadow:0 0 .2cqw rgba(0,0,0,.9)}.card .rar.set2.r-U::after{color:#e8eaee}.card .rar.set2.r-R::after,.card .rar.set2.r-M::after{color:#f0c030}
 /*set switcher*/#fs .sbtn{font-size:11px;padding:10px 14px}#fs .sbtn.active{color:#f0d080;border-color:rgba(240,208,128,.45)}
+
+/*Aether Effects tab: slim strips styled like the AE bar inside a card's rules box, colored per element frame*/
+.vtabs{display:flex;justify-content:center;gap:8px;padding:6px 10px 0}
+.vt{font-family:Cinzel;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:11px 18px;border-radius:4px;border:1px solid var(--bd);background:transparent;color:var(--dim);cursor:pointer}
+.vt i{font-style:normal;font-family:Corm;font-weight:600;letter-spacing:0;opacity:.75;margin-left:4px}
+.vt.active{color:#f0d080;border-color:rgba(240,208,128,.45);background:rgba(255,255,255,.05)}
+#aelist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;align-items:start;max-width:1000px;margin:0 auto;padding:6px 14px 30px}
+.aes{--o1:#888;--o2:#555;--pc:#d0d0d0;--ac:#888;--ed:rgba(0,0,0,.55);border-radius:9px;padding:6px;background:linear-gradient(135deg,var(--o1),var(--o2));box-shadow:0 0 0 1px rgba(0,0,0,.6),0 2px 8px rgba(0,0,0,.45)}
+.aes .sl{background:#202024;border-radius:5px;padding:3px}
+.aes .pc{background:var(--pc);border-radius:3px;box-shadow:inset 0 0 0 1px var(--ed);padding:6px 9px 7px;color:#1c1612;font-family:Corm,Georgia,serif;font-weight:500}
+.aes .hd{display:flex;align-items:center;gap:6px;border-bottom:1px solid var(--ac);padding-bottom:3px;margin-bottom:4px}
+.aes .nm{flex:1;min-width:0;font-family:Cinzel;font-weight:700;font-size:15px;line-height:1.15;color:#1c1612}
+.aes .rr{width:8px;height:8px;transform:rotate(45deg);border:1px solid #000;flex:none;margin-right:2px}
+.aes .rr.r-C{background:#222}.aes .rr.r-U{background:#bec8d2}.aes .rr.r-R{background:#e6b432}.aes .rr.r-M{background:#dc5028}
+.aes .gems{display:flex;flex:none;gap:3px;padding:0}
+.aes .gems .gem{min-width:22px;height:22px;padding:0 6px 0 7px;gap:2px;border-radius:11px;font-size:12px;border-width:1.5px;box-shadow:inset 0 -3px 4px rgba(0,0,0,.3),inset 0 2px 3px rgba(255,255,255,.35)}
+.aes .gems .gem .gs{font-size:12px}
+.aes .tx{font-size:15px;line-height:1.22;white-space:pre-wrap}
+.aes .tx .gem{display:inline-flex;vertical-align:.1em;min-width:1.12em;height:1.12em;padding:0 .16em 0 .18em;gap:.04em;margin:0 .05em;border-radius:999px;border-width:.05em;font-size:1em;line-height:1;box-shadow:inset 0 -.12em .18em rgba(0,0,0,.3),inset 0 .1em .14em rgba(255,255,255,.35)}
+.aes .tx .gem>span{font-size:.72em;line-height:1}.aes .tx .gem .gs{font-size:.78em;line-height:1}
+.aes .mt{margin-top:4px;font-size:11.5px;font-style:italic;opacity:.62}
+.aes.e-Fire{--o1:#ffb21a;--o2:#c8260a;--pc:#d8c5b6;--ac:#ff7a1e;--ed:rgba(120,30,10,.55)}
+.aes.e-Water{--o1:#1f5cb8;--o2:#0d2057;--pc:#c1c9d5;--ac:#2878dc;--ed:rgba(13,32,87,.55)}
+.aes.e-Wind{--o1:#e3eef6;--o2:#82a0ad;--pc:#d5e0ea;--ac:#6eb4eb;--ed:rgba(90,120,135,.6)}
+.aes.e-Earth{--o1:#8a5a30;--o2:#4a2c14;--pc:#d0c5b4;--ac:#966432;--ed:rgba(70,40,18,.55)}
+.aes.e-Radiant{--o1:#f6d44a;--o2:#ab8a1c;--pc:#e2d8bc;--ac:#c9a227;--ed:rgba(130,100,20,.55)}
+.aes.e-Decay{--o1:#5a2480;--o2:#2d0f40;--pc:#cbc3d0;--ac:#6a2a96;--ed:rgba(142,220,40,.7);box-shadow:0 0 0 1px #8edc28,0 2px 8px rgba(0,0,0,.45)}
+.aes.e-None{--o1:#dfe3e7;--o2:#6b7076;--pc:#cccccd;--ac:#8d9298;--ed:rgba(50,52,56,.55)}
+.aeempty{grid-column:1/-1;text-align:center;color:var(--dim);font-style:italic;padding:30px 0}
 </style></head><body>
 <header class="hd"><div class="eyebrow">Land of Elements</div><h1>JITHSUR</h1><div class="tagline">Card Catalog</div><div class="rule"></div></header>
+<nav class="vtabs" id="vtabs"><button class="vt active" data-v="cards">Cards <i id="nCards"></i></button><button class="vt" data-v="ae">Aether Effects <i id="nAE"></i></button></nav>
+<div id="view-cards">
 <div class="controls"><div class="fr" id="fs"></div><div class="fr" id="fe"></div><div class="fr" id="ft"></div><input id="q" placeholder="Search cards…"><span id="count"></span></div>
 <div id="grid"></div>
-<h2>Aether Effects</h2><div id="ae"></div>
+</div>
+<div id="view-ae" hidden>
+<div class="controls"><div class="fr" id="aefs"></div><div class="fr" id="aefe"></div><div class="fr" id="aeft"></div><input id="aeq" placeholder="Search name, element or type…"><span id="aecount"></span></div>
+<div id="aelist"></div>
+</div>
 <div id="modal"></div>
 <script>var module={};</script>
 <script>const CARDS=[
@@ -598,7 +633,7 @@ const grid=document.getElementById('grid');nodes.forEach(n=>grid.appendChild(n))
 const uniq=k=>[...new Set(cards.map(c=>c[k]))];let EL='',TY='',SE='';const SETOF=c=>c.set||'Arrival';const SETS=[...new Set(CARDS.map(SETOF))];
 function btns(id,cls,vals,lab,set){const box=document.getElementById(id);['',...vals].forEach(v=>{const b=document.createElement('button');b.className=cls+(v?'':' active');b.textContent=v?lab(v):'All';if(cls==='fbtn'&&v){b.style.color=`var(--${v}G)`}b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.classList.remove('active'));b.classList.add('active');set(v);apply()};box.appendChild(b)})}
 btns('fs','fbtn sbtn',SETS,v=>v,v=>SE=v);btns('fe','fbtn',uniq('el'),ELN,v=>EL=v);btns('ft','tbtn',uniq('type'),t=>t,v=>TY=v);
-let vis=[];function apply(){const q=document.getElementById('q').value.toLowerCase();vis=[];cards.forEach((c,i)=>{const ok=(!SE||SETOF(c)===SE)&&(!EL||c.el===EL||c.el2===EL)&&(!TY||c.type===TY)&&c.name.toLowerCase().includes(q);nodes[i].style.display=ok?'':'none';if(ok)vis.push(i)});count.textContent=vis.length+(vis.length===1?' card':' cards');if(typeof renderAE==='function')renderAE()}
+let vis=[];function apply(){const q=document.getElementById('q').value.toLowerCase();vis=[];cards.forEach((c,i)=>{const ok=(!SE||SETOF(c)===SE)&&(!EL||c.el===EL||c.el2===EL)&&(!TY||c.type===TY)&&c.name.toLowerCase().includes(q);nodes[i].style.display=ok?'':'none';if(ok)vis.push(i)});count.textContent=vis.length+(vis.length===1?' card':' cards');}
 q.oninput=apply;apply();
 const m=document.getElementById('modal');let cur=-1;
 function show(i){cur=i;const c=cards[i];m.innerHTML='<div class="mbar"><button class="mb" id="bk">‹ Back</button></div>';const d=build(c);d.onclick=null;m.appendChild(d);
@@ -610,6 +645,34 @@ function closeM(){m.style.display='none';m.innerHTML='';cur=-1}
 window.addEventListener('popstate',()=>{if(cur>=0)closeM()});
 m.onclick=e=>{if(e.target===m)history.back()};
 let sx=null;m.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});m.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>60)step(dx<0?1:-1);sx=null});
-function renderAE(){const ae=document.getElementById('ae');ae.innerHTML=CARDS.filter(c=>(c.isAether||c.type==='Aether Effect')&&(!SE||SETOF(c)===SE)).map(c=>`<div><b>${esc(c.name.replace(' (Aether Effect)',''))}</b> <b>(${c.rarity||'C'})</b><span class="m">${ELN(c.el)} · ${esc(c.cost)}</span><br>${esc(c.text).replace(/\n/g,'<br>')}</div>`).join('');;if(ae.previousElementSibling&&ae.previousElementSibling.tagName==='H2')ae.previousElementSibling.style.display=ae.innerHTML?'':'none'}renderAE();
+/*Aether Effects tab*/
+const AES=CARDS.filter(c=>c.isAether||c.type==='Aether Effect').map(c=>{const t=c.text||'';let ty;
+ if(/counts as both/i.test(t)||c.dualResource)ty='Dual Resource';
+ else if(/onto the Battlefield/i.test(t))ty='Reanimate';
+ else if(/^The attached/i.test(t))ty='Attachment';
+ else if(/Deal \d+ damage/i.test(t))ty='Damage';
+ else if(/Prevent the next|cannot be affected|Remove all damage|you control to your hand/i.test(t))ty='Protection';
+ else if(/gets? \+|gains? Attacks|\bRush\b/i.test(t))ty='Combat Boost';
+ else if(/Aether|Search your deck|Look at the top|Draw \d|Create a|Discard a card/i.test(t)&&!/Destroy|Return a (?:Character|Wounded)/i.test(t))ty='Aether & Cards';
+ else ty='Removal & Control';
+ const nm=c.name.replace(/\s*\(Aether Effect\)\s*$/,'');return Object.assign({},c,{ae:nm,aety:ty,aeset:SETOF(c)})}).sort((x,y)=>x.ae.replace(/["'+]/g,'').localeCompare(y.ae.replace(/["'+]/g,''),undefined,{sensitivity:'base'}));
+const aelist=document.getElementById('aelist');
+const aeNodes=AES.map(c=>{const d=document.createElement('div');d.className='aes e-'+c.el;d.dataset.el=c.el;d.dataset.ty=c.aety;d.dataset.set=c.aeset;
+ d.innerHTML=`<div class="sl"><div class="pc"><div class="hd"><span class="rr r-${c.rarity||'C'}" title="${{C:'Common',U:'Uncommon',R:'Rare',M:'Mythic'}[c.rarity||'C']}"></span><div class="nm">${esc(c.ae)}</div><div class="gems">${gems(c.cost||'')}</div></div><div class="tx">${rulesHtml(c.text)}</div><div class="mt">${esc(c.aety)} · ${ELN(c.el)} · ${esc(c.aeset)}</div></div></div>`;aelist.appendChild(d);return d});
+let AEL='',AET='',AES_='';
+function aeBtns(id,cls,vals,lab,set){const box=document.getElementById(id);['',...vals].forEach(v=>{const b=document.createElement('button');b.className=cls+(v?'':' active');b.textContent=v?lab(v):'All';if(cls==='fbtn'&&v&&id==='aefe'){b.style.color=`var(--${v}G)`}b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.classList.remove('active'));b.classList.add('active');set(v);applyAE()};box.appendChild(b)})}
+const aeUniq=k=>[...new Set(AES.map(c=>c[k]))];
+aeBtns('aefs','fbtn sbtn',[...new Set(AES.map(c=>c.aeset))],v=>v,v=>AES_=v);
+aeBtns('aefe','fbtn',aeUniq('el'),ELN,v=>AEL=v);
+aeBtns('aeft','tbtn',aeUniq('aety').sort(),t=>t,v=>AET=v);
+function applyAE(){const q=document.getElementById('aeq').value.toLowerCase().trim();let n=0;
+ AES.forEach((c,i)=>{const hay=(c.ae+' '+ELN(c.el)+' '+c.aety+' '+(c.el2?ELN(c.el2):'')).toLowerCase();const ok=(!AES_||c.aeset===AES_)&&(!AEL||c.el===AEL)&&(!AET||c.aety===AET)&&(!q||q.split(/\s+/).every(w=>hay.includes(w)));aeNodes[i].style.display=ok?'':'none';if(ok)n++});
+ document.getElementById('aecount').textContent=n+(n===1?' effect':' effects');
+ let e=document.getElementById('aeempty');if(!n&&!e){e=document.createElement('div');e.id='aeempty';e.className='aeempty';e.textContent='No Aether Effects match.';aelist.appendChild(e)}else if(n&&e)e.remove()}
+document.getElementById('aeq').oninput=applyAE;applyAE();
+document.getElementById('nCards').textContent=cards.length;document.getElementById('nAE').textContent=AES.length;
+function showView(v,push){const ae=v==='ae';document.getElementById('view-cards').hidden=ae;document.getElementById('view-ae').hidden=!ae;document.querySelectorAll('#vtabs .vt').forEach(b=>b.classList.toggle('active',b.dataset.v===v));if(push!==false&&history.replaceState)history.replaceState(history.state,'',ae?'#aether':location.pathname+location.search)}
+document.querySelectorAll('#vtabs .vt').forEach(b=>b.onclick=()=>showView(b.dataset.v));
+if(location.hash==='#aether')showView('ae',false);
 const hz=decodeURIComponent(location.hash.slice(1));if(hz.startsWith('zoom=')){const c=cards.find(c=>c.name===hz.slice(5));if(c)document.fonts.ready.then(()=>zoom(cards.indexOf(c)))}
 </script></body></html>
