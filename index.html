@@ -111,9 +111,37 @@ h2{color:#f0d080;letter-spacing:.08em}
 .aes.e-Decay{--o1:#5a2480;--o2:#2d0f40;--pc:#cbc3d0;--ac:#6a2a96;--ed:rgba(142,220,40,.7);box-shadow:0 0 0 1px #8edc28,0 2px 8px rgba(0,0,0,.45)}
 .aes.e-None{--o1:#dfe3e7;--o2:#6b7076;--pc:#cccccd;--ac:#8d9298;--ed:rgba(50,52,56,.55)}
 .aeempty{grid-column:1/-1;text-align:center;color:var(--dim);font-style:italic;padding:30px 0}
+.promo{padding:8px 12px 18px;max-width:920px;margin:0 auto}
+.promo h2{font-family:Cinzel;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#f0d080;text-align:center;margin:12px 0 14px}
+.promo-posters,.promo-boxes{display:grid;gap:8px}
+.promo-posters{grid-template-columns:repeat(3,minmax(0,1fr))}
+.promo-boxes{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px}
+.promo-wide{margin-top:10px}
+.promo-item{margin:0}
+.promo-item img{width:100%;height:auto;display:block;border-radius:6px;border:1px solid var(--bd);cursor:pointer;background:#0e0d1a;vertical-align:middle}
+.promo-item figcaption{font-family:Corm;font-size:12px;color:var(--mid);text-align:center;margin-top:6px;line-height:1.3;padding:0 2px}
+#promo-lb{position:fixed;inset:0;background:rgba(4,4,10,.94);z-index:20;display:none;align-items:center;justify-content:center;padding:12px;cursor:pointer}
+#promo-lb.show{display:flex}
+#promo-lb img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:4px}
 </style></head><body>
 <header class="hd"><div class="eyebrow">Land of Elements</div><h1>JITHSUR</h1><div class="tagline">Card Catalog</div><div class="rule"></div></header>
 <nav class="vtabs" id="vtabs"><button class="vt active" data-v="cards">Cards <i id="nCards"></i></button><button class="vt" data-v="ae">Aether Effects <i id="nAE"></i></button></nav>
+<section class="promo" id="promo" aria-label="Posters and Box Art">
+<h2>Posters &amp; Box Art</h2>
+<div class="promo-posters">
+<figure class="promo-item"><img src="promo/arrival-poster.webp" alt="Jithsur Arrival poster with Emberstrike Maureen and the six elements" width="720" height="1280" loading="lazy" decoding="async"><figcaption>Arrival Poster</figcaption></figure>
+<figure class="promo-item"><img src="promo/emberstrike-maureen-poster.webp" alt="Emberstrike Maureen over burning Jithsur" width="720" height="1280" loading="lazy" decoding="async"><figcaption>Emberstrike Maureen over burning Jithsur</figcaption></figure>
+<figure class="promo-item"><img src="promo/six-champions-poster.webp" alt="Emberstrike Maureen before the six champions" width="720" height="1280" loading="lazy" decoding="async"><figcaption>Emberstrike Maureen before the six champions</figcaption></figure>
+</div>
+<div class="promo-boxes">
+<figure class="promo-item"><img src="promo/booster-display-box.webp" alt="Open Jithsur booster display box, 36 booster packs" width="1152" height="864" loading="lazy" decoding="async"><figcaption>36 Booster Packs</figcaption></figure>
+<figure class="promo-item"><img src="promo/arrival-box.webp" alt="Sealed Jithsur Arrival box with the Arrival shield" width="1152" height="864" loading="lazy" decoding="async"><figcaption>Arrival Box</figcaption></figure>
+</div>
+<div class="promo-wide">
+<figure class="promo-item"><img src="promo/convention-table-cloth.webp" alt="Jithsur convention table cloth" width="1200" height="675" loading="lazy" decoding="async"><figcaption>Convention Table Cloth</figcaption></figure>
+</div>
+</section>
+<div id="promo-lb"><img alt=""></div>
 <div id="view-cards">
 <div class="controls"><div class="fr" id="fs"></div><div class="fr" id="fe"></div><div class="fr" id="ft"></div><input id="q" placeholder="Search cards…"><span id="count"></span></div>
 <div id="grid"></div>
@@ -697,4 +725,13 @@ function showView(v,push){const ae=v==='ae';document.getElementById('view-cards'
 document.querySelectorAll('#vtabs .vt').forEach(b=>b.onclick=()=>showView(b.dataset.v));
 if(location.hash==='#aether')showView('ae',false);
 const hz=decodeURIComponent(location.hash.slice(1));if(hz.startsWith('zoom=')){const c=cards.find(c=>c.name===hz.slice(5));if(c)document.fonts.ready.then(()=>zoom(cards.indexOf(c)))}
+(function(){
+ const lb=document.getElementById('promo-lb');
+ const img=lb.querySelector('img');
+ function closeLb(){lb.classList.remove('show');img.removeAttribute('src');img.alt='';document.body.style.removeProperty('overflow')}
+ function openLb(src,alt){img.src=src;img.alt=alt||'';lb.classList.add('show');document.body.style.overflow='hidden'}
+ document.getElementById('promo').addEventListener('click',e=>{const t=e.target.closest('.promo-item img');if(!t)return;openLb(t.currentSrc||t.src,t.alt)});
+ lb.addEventListener('click',closeLb);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('show')){e.preventDefault();closeLb()}});
+})();
 </script></body></html>
